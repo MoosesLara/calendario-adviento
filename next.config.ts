@@ -1,9 +1,14 @@
 import type { NextConfig } from "next";
 
+import { env } from "./src/config/env";
+
+// Exportación estática para GitHub Pages. Next.js no admite cacheComponents
+// ni partialPrefetching con output: "export".
 const nextConfig: NextConfig = {
-  /* config options here */
-  cacheComponents: true,
-  partialPrefetching: true,
+  output: "export",
+  basePath: env.NEXT_PUBLIC_BASE_PATH,
+  trailingSlash: true,
+  images: { unoptimized: true },
   reactCompiler: true,
   turbopack: {
     rules: {

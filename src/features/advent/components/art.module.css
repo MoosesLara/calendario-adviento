@@ -1,0 +1,916 @@
+/* Ilustraciones dibujadas solo con CSS. La casilla mide 100cqw x 100cqw. */
+.art,
+.art i,
+.art i::before,
+.art i::after {
+  position: absolute;
+  display: block;
+}
+.art {
+  inset: 0;
+}
+.art i::before,
+.art i::after {
+  content: "";
+}
+
+/* 1. Esfera */
+.bauble {
+  transform-origin: 40% 0;
+  animation: swing 3s ease-in-out infinite;
+}
+.bauble .p1 {
+  left: 39%;
+  top: 0;
+  width: 1.4%;
+  height: 29%;
+  background: #fff;
+}
+.bauble .p2 {
+  left: 33%;
+  top: 27%;
+  width: 14%;
+  height: 11%;
+  border-radius: 2cqw;
+  background: #f1e6e8;
+}
+.bauble .p3 {
+  left: 14%;
+  top: 35%;
+  width: 52%;
+  height: 52%;
+  border-radius: 50%;
+  background: linear-gradient(
+    #129a72 0 28%,
+    #fff 28% 34%,
+    #f27a91 34% 62%,
+    #fff 62% 68%,
+    #129a72 68%
+  );
+  box-shadow: inset -5cqw -4cqw 0 rgb(0 0 0 / 14%);
+}
+.bauble .p4 {
+  left: 21%;
+  top: 43%;
+  width: 9%;
+  height: 15%;
+  border-radius: 50%;
+  background: rgb(255 255 255 / 55%);
+  rotate: 35deg;
+}
+
+/* 2. Regalo dorado */
+.giftGold {
+  animation: hop 2.6s ease-in-out infinite;
+}
+.giftGold .p1 {
+  left: 22%;
+  top: 52%;
+  width: 52%;
+  height: 38%;
+  background: #f5b53d;
+}
+.giftGold .p2 {
+  left: 17%;
+  top: 40%;
+  width: 62%;
+  height: 14%;
+  background: #ffc851;
+  box-shadow: 0 1.5cqw 0 rgb(0 0 0 / 18%);
+}
+.giftGold .p3 {
+  left: 43%;
+  top: 40%;
+  width: 10%;
+  height: 50%;
+  background: #fff;
+}
+.giftGold .p4 {
+  left: 22%;
+  top: 69%;
+  width: 52%;
+  height: 8%;
+  background: #fff;
+}
+.giftGold .p5,
+.giftGold .p6 {
+  left: 29%;
+  top: 26%;
+  width: 19%;
+  height: 12%;
+  border: 2.5cqw solid #fff;
+  border-radius: 50% 50% 10% 50%;
+  rotate: 18deg;
+}
+.giftGold .p6 {
+  left: 48%;
+  border-radius: 50% 50% 50% 10%;
+  rotate: -18deg;
+}
+
+/* 4. Pájaro */
+.bird {
+  animation: hop 2.2s ease-in-out infinite;
+}
+.bird .p1 {
+  left: 8%;
+  top: 77%;
+  width: 84%;
+  height: 4%;
+  border-radius: 2cqw;
+  background: #7a4a32;
+  rotate: -4deg;
+}
+.bird .p2 {
+  left: 8%;
+  top: 59%;
+  width: 28%;
+  height: 12%;
+  background: #8f1030;
+  clip-path: polygon(0 0, 100% 30%, 100% 80%, 15% 100%, 35% 55%);
+  rotate: 14deg;
+}
+.bird .p3 {
+  left: 26%;
+  top: 46%;
+  width: 44%;
+  height: 29%;
+  border-radius: 30% 45% 60% 60%;
+  background: #e8315a;
+}
+.bird .p4 {
+  left: 46%;
+  top: 31%;
+  width: 29%;
+  height: 29%;
+  border-radius: 50%;
+  background: #e8315a;
+}
+.bird .p5 {
+  left: 32%;
+  top: 53%;
+  width: 26%;
+  height: 15%;
+  border-radius: 10% 50% 60% 60%;
+  background: #a8173a;
+  transform-origin: right top;
+  animation: flap 0.9s ease-in-out infinite;
+}
+.bird .p6 {
+  left: 63%;
+  top: 40%;
+  width: 6%;
+  height: 6%;
+  border-radius: 50%;
+  background: #1c0a0e;
+}
+.bird .p7 {
+  left: 73%;
+  top: 44%;
+  width: 14%;
+  height: 9%;
+  background: #f5b53d;
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
+}
+.bird .p8,
+.bird .p9 {
+  left: 43%;
+  top: 73%;
+  width: 2%;
+  height: 7%;
+  background: #f5b53d;
+}
+.bird .p9 {
+  left: 54%;
+}
+
+/* 5. Gorro de lana */
+.hat {
+  transform-origin: 50% 80%;
+  animation: swing 4s ease-in-out infinite;
+}
+.hat .p1 {
+  left: 20%;
+  top: 36%;
+  width: 58%;
+  height: 42%;
+  border-radius: 50% 50% 0 0 / 80% 80% 0 0;
+  background:
+    radial-gradient(circle, #fff 1.4cqw, transparent 1.7cqw) 0 0 / 12cqw 13cqw,
+    #d8284e;
+}
+.hat .p2 {
+  left: 38%;
+  top: 22%;
+  width: 21%;
+  height: 21%;
+  border-radius: 50%;
+  background: #fff;
+}
+.hat .p3 {
+  left: 15%;
+  top: 70%;
+  width: 68%;
+  height: 17%;
+  border-radius: 5cqw;
+  background: repeating-linear-gradient(90deg, #fff 0 5cqw, #e9dfe2 5cqw 7cqw);
+}
+.hat .p4 {
+  left: 20%;
+  top: 60%;
+  width: 58%;
+  height: 4%;
+  background: #fff;
+}
+
+/* 7. Bota */
+.sock {
+  transform-origin: 50% 20%;
+  animation: swing 3.4s ease-in-out infinite;
+}
+.sock .p1 {
+  left: 38%;
+  top: 32%;
+  width: 34%;
+  height: 42%;
+  background: #d8284e;
+}
+.sock .p2 {
+  left: 17%;
+  top: 58%;
+  width: 55%;
+  height: 28%;
+  border-radius: 50% 12% 45% 50%;
+  background: #d8284e;
+}
+.sock .p3 {
+  left: 34%;
+  top: 23%;
+  width: 43%;
+  height: 15%;
+  border-radius: 4cqw;
+  background: #fff;
+}
+.sock .p4 {
+  left: 38%;
+  top: 46%;
+  width: 34%;
+  height: 10%;
+  background:
+    linear-gradient(45deg, transparent 38%, #fff 38% 62%, transparent 62%) 0 0 / 8cqw 100%,
+    #d8284e;
+}
+.sock .p5 {
+  left: 17%;
+  top: 65%;
+  width: 17%;
+  height: 21%;
+  border-radius: 80% 10% 20% 80%;
+  background: #8f1030;
+}
+
+/* 8. Velas */
+.candles .p1,
+.candles .p2 {
+  left: 22%;
+  top: 45%;
+  width: 16%;
+  height: 49%;
+  border-radius: 2cqw;
+  background: repeating-linear-gradient(155deg, #fff 0 5cqw, #e8315a 5cqw 11cqw);
+}
+.candles .p2 {
+  left: 52%;
+  top: 55%;
+  height: 39%;
+  background: repeating-linear-gradient(25deg, #fff 0 5cqw, #129a72 5cqw 11cqw);
+}
+.candles .p3,
+.candles .p4 {
+  left: 23.5%;
+  top: 21%;
+  width: 13%;
+  height: 21%;
+  border-radius: 50% 50% 50% 50% / 68% 68% 32% 32%;
+  background: radial-gradient(circle at 50% 75%, #fff3a0 25%, #f5a52d 55%, #f06a2a);
+  box-shadow: 0 0 8cqw #f5a52d;
+  transform-origin: 50% 100%;
+  animation: flicker 0.7s ease-in-out infinite alternate;
+}
+.candles .p4 {
+  left: 53.5%;
+  top: 31%;
+  animation-delay: -0.35s;
+}
+.candles .p5,
+.candles .p6 {
+  left: 29.4%;
+  top: 40%;
+  width: 1.4%;
+  height: 6%;
+  background: #1c0a0e;
+}
+.candles .p6 {
+  left: 59.4%;
+  top: 50%;
+}
+
+/* 10. Taza */
+.cup .p1 {
+  left: 14%;
+  top: 75%;
+  width: 66%;
+  height: 13%;
+  border-radius: 50%;
+  background: #f1e6e8;
+}
+.cup .p2 {
+  left: 63%;
+  top: 52%;
+  width: 20%;
+  height: 20%;
+  border: 3.5cqw solid #fff;
+  border-radius: 50%;
+}
+.cup .p3 {
+  left: 21%;
+  top: 46%;
+  width: 52%;
+  height: 37%;
+  border-radius: 0 0 45% 45% / 0 0 70% 70%;
+  background:
+    linear-gradient(45deg, transparent 40%, #d8284e 40% 60%, transparent 60%) 0 12cqw /
+      10cqw 10cqw repeat-x,
+    #fff;
+}
+.cup .p4 {
+  left: 21%;
+  top: 41%;
+  width: 52%;
+  height: 11%;
+  border: 2cqw solid #fff;
+  border-radius: 50%;
+  background: #6b3524;
+}
+.cup .p5,
+.cup .p6,
+.cup .p7 {
+  left: 31%;
+  top: 22%;
+  width: 3%;
+  height: 16%;
+  border-radius: 3cqw;
+  background: rgb(255 255 255 / 75%);
+  animation: steam 2.4s ease-in-out infinite;
+}
+.cup .p6 {
+  left: 45%;
+  animation-delay: -0.8s;
+}
+.cup .p7 {
+  left: 59%;
+  animation-delay: -1.6s;
+}
+
+/* 11. Copo de nieve */
+.snowflake {
+  transform-origin: 43% 62%;
+  animation: spin 14s linear infinite;
+}
+.snowflake i {
+  left: 41.5%;
+  top: 33%;
+  width: 3%;
+  height: 58%;
+  border-radius: 2cqw;
+  background: #fff;
+}
+.snowflake i::before,
+.snowflake i::after {
+  left: -4cqw;
+  top: 5cqw;
+  width: 11cqw;
+  height: 11cqw;
+  border: solid #fff;
+  border-width: 0 2.4cqw 2.4cqw 0;
+  rotate: 225deg;
+}
+.snowflake i::after {
+  top: auto;
+  bottom: 5cqw;
+  rotate: 45deg;
+}
+.snowflake .p2 {
+  rotate: 60deg;
+}
+.snowflake .p3 {
+  rotate: 120deg;
+}
+
+/* 13. Adorno blanco */
+.ornament {
+  transform-origin: 45% 0;
+  animation: swing 3.2s ease-in-out -1s infinite;
+}
+.ornament .p1 {
+  left: 44.3%;
+  top: 0;
+  width: 1.4%;
+  height: 30%;
+  background: #fff;
+}
+.ornament .p2 {
+  left: 38%;
+  top: 28%;
+  width: 14%;
+  height: 10%;
+  border-radius: 2cqw;
+  background: #f5b53d;
+}
+.ornament .p3 {
+  left: 21%;
+  top: 36%;
+  width: 48%;
+  height: 42%;
+  border-radius: 50%;
+  background: linear-gradient(
+    #fff 0 36%,
+    #e8315a 36% 46%,
+    #fff 46% 54%,
+    #129a72 54% 64%,
+    #fff 64%
+  );
+  box-shadow: inset -4cqw -3cqw 0 rgb(0 0 0 / 8%);
+}
+.ornament .p4 {
+  left: 32%;
+  top: 71%;
+  width: 26%;
+  height: 17%;
+  background: #fff;
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
+}
+.ornament .p5 {
+  left: 41%;
+  top: 85%;
+  width: 8%;
+  height: 8%;
+  border-radius: 50%;
+  background: #e8315a;
+}
+
+/* 14. Bastón de caramelo */
+.candy svg {
+  width: 100%;
+  height: 100%;
+  fill: none;
+  stroke-width: 11;
+  transform-origin: 50% 60%;
+  animation: swing 3.6s ease-in-out infinite;
+}
+.candyBase {
+  stroke: #fff;
+  stroke-linecap: round;
+}
+.candyLines {
+  stroke: #e8315a;
+  stroke-dasharray: 5 9;
+}
+
+/* 16. Gorro de Santa */
+.santaHat {
+  transform-origin: 50% 85%;
+  animation: swing 3.8s ease-in-out infinite;
+}
+.santaHat .p1 {
+  left: 17%;
+  top: 31%;
+  width: 56%;
+  height: 49%;
+  background:
+    radial-gradient(circle, #fff 1.5cqw, transparent 1.8cqw) 0 0 / 14cqw 13cqw,
+    #d8284e;
+  clip-path: polygon(0 100%, 55% 0, 100% 100%);
+}
+.santaHat .p2 {
+  left: 40%;
+  top: 22%;
+  width: 19%;
+  height: 19%;
+  border-radius: 50%;
+  background: #fff;
+}
+.santaHat .p3 {
+  left: 11%;
+  top: 74%;
+  width: 68%;
+  height: 15%;
+  border-radius: 8cqw;
+  background: #fff;
+}
+
+/* 17. Regalo blanco */
+.giftWhite .p1 {
+  left: 24%;
+  top: 29%;
+  width: 46%;
+  height: 62%;
+  background:
+    radial-gradient(circle, #e8315a 1cqw, transparent 1.3cqw) 0 0 / 11cqw 12cqw,
+    #fff;
+  box-shadow: 2cqw 2cqw 0 rgb(0 0 0 / 22%);
+}
+.giftWhite .p2 {
+  left: 43%;
+  top: 29%;
+  width: 8%;
+  height: 62%;
+  background: #d8284e;
+}
+.giftWhite .p3 {
+  left: 24%;
+  top: 49%;
+  width: 46%;
+  height: 7%;
+  background: #d8284e;
+}
+.giftWhite .p4,
+.giftWhite .p5 {
+  left: 30%;
+  top: 17%;
+  width: 17%;
+  height: 11%;
+  border: 2.4cqw solid #d8284e;
+  border-radius: 50% 50% 10% 50%;
+  rotate: 18deg;
+}
+.giftWhite .p5 {
+  left: 47%;
+  border-radius: 50% 50% 50% 10%;
+  rotate: -18deg;
+}
+
+/* 19. Reno */
+.reindeer {
+  animation: hop 3s ease-in-out infinite;
+}
+.reindeer .p1,
+.reindeer .p2 {
+  left: 27%;
+  top: 22%;
+  width: 4%;
+  height: 25%;
+  border-radius: 3cqw;
+  background: #8a5a3b;
+  rotate: -22deg;
+}
+.reindeer .p2 {
+  left: 60%;
+  rotate: 22deg;
+}
+.reindeer .p1::before,
+.reindeer .p2::before,
+.reindeer .p1::after,
+.reindeer .p2::after {
+  left: -7cqw;
+  top: 5cqw;
+  width: 10cqw;
+  height: 3.5cqw;
+  border-radius: 3cqw;
+  background: #8a5a3b;
+  rotate: 35deg;
+}
+.reindeer .p1::after,
+.reindeer .p2::after {
+  left: 1cqw;
+  top: 11cqw;
+  rotate: -35deg;
+}
+.reindeer .p3,
+.reindeer .p4 {
+  left: 13%;
+  top: 48%;
+  width: 21%;
+  height: 12%;
+  border-radius: 80% 20%;
+  background: #b57a52;
+  rotate: 18deg;
+}
+.reindeer .p4 {
+  left: 59%;
+  border-radius: 20% 80%;
+  rotate: -18deg;
+}
+.reindeer .p5 {
+  left: 25%;
+  top: 40%;
+  width: 43%;
+  height: 49%;
+  border-radius: 48% 48% 50% 50% / 42% 42% 58% 58%;
+  background: #c98f63;
+}
+.reindeer .p6 {
+  left: 31%;
+  top: 65%;
+  width: 31%;
+  height: 24%;
+  border-radius: 50%;
+  background: #f4dcc0;
+}
+.reindeer .p7,
+.reindeer .p8 {
+  left: 34%;
+  top: 56%;
+  width: 6%;
+  height: 7%;
+  border-radius: 50%;
+  background: #2b130c;
+  animation: blink 4s infinite;
+}
+.reindeer .p8 {
+  left: 53%;
+}
+.reindeer .p9 {
+  left: 41%;
+  top: 68%;
+  width: 11%;
+  height: 10%;
+  border-radius: 50%;
+  background: #e8213f;
+  animation: nose 1.8s ease-in-out infinite;
+}
+.reindeer .p10 {
+  left: 41%;
+  top: 77%;
+  width: 11%;
+  height: 6%;
+  border-bottom: 1.3cqw solid #6b3524;
+  border-radius: 50%;
+}
+
+/* 20. Estrellas colgantes */
+.stars i {
+  left: 22%;
+  top: 0;
+  width: 1%;
+  height: 52%;
+  background: #fff;
+  transform-origin: top;
+  animation: swing 3s ease-in-out infinite;
+}
+.stars .p2 {
+  left: 47%;
+  height: 70%;
+  animation-delay: -1s;
+}
+.stars .p3 {
+  left: 73%;
+  height: 56%;
+  animation-delay: -2s;
+}
+.stars i::after {
+  left: 50%;
+  bottom: -9cqw;
+  width: 20cqw;
+  height: 20cqw;
+  translate: -50% 0;
+}
+
+/* Forma de estrella compartida. */
+.stars i::after,
+.star .p1,
+.star .p2,
+.tree .p5 {
+  background: #fff;
+  clip-path: polygon(
+    50% 0,
+    61% 35%,
+    98% 35%,
+    68% 57%,
+    79% 91%,
+    50% 70%,
+    21% 91%,
+    32% 57%,
+    2% 35%,
+    39% 35%
+  );
+}
+
+/* 22. Corona */
+.wreath .p1 {
+  left: 18%;
+  top: 25%;
+  width: 62%;
+  height: 62%;
+  border: 11cqw dotted #1b8a5f;
+  border-radius: 50%;
+}
+.wreath .p2 {
+  left: 21%;
+  top: 28%;
+  width: 56%;
+  height: 56%;
+  border: 9cqw solid #0b5c41;
+  border-radius: 50%;
+}
+.wreath .p3,
+.wreath .p4 {
+  left: 31%;
+  top: 24%;
+  width: 19%;
+  height: 14%;
+  background: #e8315a;
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
+  scale: -1 1;
+}
+.wreath .p4 {
+  left: 48%;
+  scale: 1 1;
+}
+.wreath .p5 {
+  left: 45%;
+  top: 27%;
+  width: 9%;
+  height: 9%;
+  border-radius: 50%;
+  background: #a8173a;
+}
+.wreath .p6,
+.wreath .p7,
+.wreath .p8,
+.wreath .p9 {
+  left: 22%;
+  top: 47%;
+  width: 8%;
+  height: 8%;
+  border-radius: 50%;
+  background: #ff4d6d;
+  animation: twinkle 1.6s ease-in-out infinite;
+}
+.wreath .p7 {
+  left: 68%;
+  top: 49%;
+  background: #f5b53d;
+  animation-delay: -0.4s;
+}
+.wreath .p8 {
+  left: 31%;
+  top: 73%;
+  background: #f5b53d;
+  animation-delay: -0.8s;
+}
+.wreath .p9 {
+  left: 61%;
+  top: 74%;
+  animation-delay: -1.2s;
+}
+
+/* 23. Estrella dorada */
+.star {
+  transform-origin: 44% 59%;
+  animation: twinkle 2.4s ease-in-out infinite;
+}
+.star .p1 {
+  left: 12%;
+  top: 27%;
+  width: 64%;
+  height: 64%;
+  background: #f5b53d;
+}
+.star .p2 {
+  left: 25%;
+  top: 40%;
+  width: 38%;
+  height: 38%;
+  background: #c9822a;
+}
+.star .p3 {
+  left: 39%;
+  top: 54%;
+  width: 10%;
+  height: 10%;
+  border-radius: 50%;
+  background: #ffe08a;
+}
+
+/* 24. Árbol */
+.tree .p1,
+.tree .p2,
+.tree .p3 {
+  left: 29%;
+  top: 27%;
+  width: 32%;
+  height: 27%;
+  background: #fff;
+  clip-path: polygon(50% 0, 100% 100%, 0 100%);
+}
+.tree .p2 {
+  left: 23%;
+  top: 41%;
+  width: 44%;
+  height: 29%;
+}
+.tree .p3 {
+  left: 17%;
+  top: 56%;
+  width: 56%;
+  height: 31%;
+}
+.tree .p4 {
+  left: 41%;
+  top: 86%;
+  width: 8%;
+  height: 10%;
+  background: #7a4a32;
+}
+.tree .p5 {
+  left: 35%;
+  top: 14%;
+  width: 20%;
+  height: 20%;
+  background: #f5b53d;
+  animation: twinkle 1.8s ease-in-out infinite;
+}
+
+/* 25. Destellos alrededor del número */
+.burst {
+  background: repeating-conic-gradient(
+    from 0deg at 50% 50%,
+    rgb(255 255 255 / 35%) 0 2deg,
+    transparent 2deg 15deg
+  );
+  mask: radial-gradient(circle, transparent 30cqw, #000 31cqw 44cqw, transparent 45cqw);
+  animation: spin 30s linear infinite;
+}
+
+@keyframes swing {
+  0%,
+  100% {
+    rotate: -5deg;
+  }
+  50% {
+    rotate: 5deg;
+  }
+}
+@keyframes hop {
+  0%,
+  100% {
+    translate: 0 0;
+  }
+  50% {
+    translate: 0 -3cqw;
+  }
+}
+@keyframes flap {
+  50% {
+    rotate: -22deg;
+  }
+}
+@keyframes flicker {
+  to {
+    scale: 0.85 1.12;
+    rotate: 4deg;
+  }
+}
+@keyframes steam {
+  0% {
+    opacity: 0;
+    translate: 0 4cqw;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    translate: 3cqw -7cqw;
+  }
+}
+@keyframes spin {
+  to {
+    rotate: 360deg;
+  }
+}
+@keyframes blink {
+  95% {
+    scale: 1 0.1;
+  }
+}
+@keyframes nose {
+  50% {
+    box-shadow: 0 0 9cqw 2cqw #ff3b58;
+  }
+}
+@keyframes twinkle {
+  50% {
+    scale: 0.85;
+    filter: brightness(1.3);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .art,
+  .art *,
+  .art svg {
+    animation: none !important;
+  }
+}
